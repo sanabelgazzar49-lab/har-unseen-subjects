@@ -1,0 +1,8 @@
+python 3.13.16
+numpy 2.4.6
+pandas 2.2.3
+scikit-learn 1.6.1
+scipy 1.16.3
+tensorflow 2.21.0
+keras 3.15.1
+CPU: x86_64 x2 cores | GPU: Tesla T4
