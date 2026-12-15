@@ -1,0 +1,13 @@
+model,stage,seconds,hardware,note
+RF,"tuning (12 configs x 5 folds, 100 trees)",1851.656611919403,CPU,
+RF,tree-count check (500 trees x 5 folds),274.9513659477234,CPU,
+RF,final training (17 fit subjects),32.5582287311554,CPU,
+CNN,final training seed 0,31.23833680152893,CPU,
+CNN,final training seed 1,25.758414030075077,CPU,
+CNN,final training seed 2,28.345593214035038,CPU,
+RF,inference on test (2947 windows),0.2827613353729248,CPU,
+CNN,"inference on test (2947 windows), mean of 3 seeds",1.7172149817148843,CPU,
+SVM,"tuning (GroupKFold, 12 combos x 5 folds)",169.24311184883118,CPU,
+SVM,final training (17 subjects),0.7654814720153809,CPU,
+SVM,inference on test (2947 windows),2.1626551151275635,CPU,
+SVM,tuning extension (9 combos x 5 folds),74.41984677314758,CPU,

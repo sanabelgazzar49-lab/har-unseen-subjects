@@ -1,0 +1,5 @@
+model,stage,seconds,hardware
+RF,"tuning (12 configs x 5 folds, 100 trees)",1851.656611919403,CPU
+SVM,"tuning (GroupKFold, 12 combos x 5 folds)",169.24311184883118,CPU
+SVM,tuning extension (9 combos x 5 folds),74.41984677314758,CPU
+CNN,epoch selection (GroupKFold 5 x 2 seeds x 40 epochs),375.5490174293518,GPU

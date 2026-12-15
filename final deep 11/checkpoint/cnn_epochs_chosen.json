@@ -1,0 +1,1 @@
+{"epochs": 2, "rule": "smallest epoch within 0.002 of max mean CV macro-F1 (GroupKFold 5 on 21 train subjects, 2 seeds)"}
